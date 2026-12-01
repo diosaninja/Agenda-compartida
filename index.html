@@ -225,6 +225,7 @@ input[type=color]::-webkit-color-swatch-wrapper{padding:0}input[type=color]::-we
       <a class="btn small" href="ocio.html" title="Mi Estantería: libros, películas, series, animes y podcasts" style="text-decoration:none;color:inherit"><svg viewBox="0 0 24 24"><path d="M3 20.5h18"/><rect x="4" y="5" width="3.5" height="15.5" rx=".8"/><rect x="8.5" y="3" width="3.5" height="17.5" rx=".8"/><path d="M13.6 6.4l3.3-.9 3.6 14.1-3.3.9z"/></svg>Estantería</a>
       <a class="btn small" href="enlaces.html" title="Mis Enlaces: carpetas y libretas de enlaces e imágenes" style="text-decoration:none;color:inherit"><svg viewBox="0 0 24 24"><path d="M10 13.5a4.5 4.5 0 0 0 6.4.4l3-3a4.5 4.5 0 0 0-6.4-6.4l-1.6 1.6"/><path d="M14 10.5a4.5 4.5 0 0 0-6.4-.4l-3 3a4.5 4.5 0 0 0 6.4 6.4l1.6-1.6"/></svg>Enlaces</a>
       <a class="btn small" href="viajes.html" title="Mis Viajes: pasaporte, diario, fotos, álbum, tickets y mapa" style="text-decoration:none;color:inherit"><svg viewBox="0 0 24 24"><path d="M10.6 13.4L3.5 11l1.4-1.4 7.6.9 4.2-4.3a1.8 1.8 0 0 1 2.6 2.6l-4.3 4.2.9 7.6-1.4 1.4-2.4-7.1"/><path d="M6 17l-2.5-.5M7.5 18.5L8 21"/></svg>Viajes</a>
+      <a class="btn small" href="musica.html" title="音楽 Mi Música: listas de canciones y playlists de YouTube y Apple Music" style="text-decoration:none;color:inherit"><svg viewBox="0 0 24 24"><path d="M9 18V5.5l11-2V16"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/><path d="M9 9.5l11-2"/></svg>Música</a>
       <a class="btn small" href="#misapps" title="Elegir qué apps ves" style="text-decoration:none;color:inherit"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 0 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 0 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 0 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 0 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>Mis apps</a>
     </div>
     <div class="lib-body" id="libBody"></div>
@@ -2584,7 +2585,7 @@ init();
 <script>/* Mis apps: cada persona elige qué apps ve (solo en su aparato) */
 (function(){
   var KEY='compartida.apps.ocultas';
-  var APPS=[['calendario.html','📅','Calendario'],['libreta.html','📝','Mi Libreta'],['cuentas.html','💶','Cuentas'],['ocio.html','📚','Estantería'],['enlaces.html','🔗','Enlaces'],['viajes.html','✈️','Viajes']];
+  var APPS=[['calendario.html','📅','Calendario'],['libreta.html','📝','Mi Libreta'],['cuentas.html','💶','Cuentas'],['ocio.html','📚','Estantería'],['enlaces.html','🔗','Enlaces'],['viajes.html','✈️','Viajes'],['musica.html','🎵','Música']];
   function get(){try{return JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){return[]}}
   function set(a){try{localStorage.setItem(KEY,JSON.stringify(a))}catch(e){}apply();}
   var st=document.createElement('style');document.head.appendChild(st);

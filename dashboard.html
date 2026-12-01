@@ -662,7 +662,7 @@ const CALI=['Calentamiento: óvalos y bucles, 3 filas','Trazos básicos: vertica
 'Mayúsculas decorativas: A – I','Números 0 – 9 con tu mejor letra','Una frase de gratitud bonita','Una palabra N5 en japonés ×5 (ありがとう, おはよう…)','Cenefa de trazos curvos y ondas',
 'Repasa una ficha del Cuaderno de tinta','Escribe la fecha de hoy en japonés: '+'今日'];
 const dayIndex=(ds,n)=>{const d=fromYmd(ds);const s=Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5;return((Math.floor(s)%n)+n)%n;};
-const APPS=[['calendario.html','📅','Calendario'],['libreta.html','📝','Mi Libreta'],['cuentas.html','💶','Cuentas'],['ocio.html','📚','Estantería'],['enlaces.html','🔗','Enlaces'],['viajes.html','✈️','Viajes'],['index.html?biblioteca','🗂️','Biblioteca'],['#misapps','⚙️','Mis apps']];
+const APPS=[['calendario.html','📅','Calendario'],['libreta.html','📝','Mi Libreta'],['cuentas.html','💶','Cuentas'],['ocio.html','📚','Estantería'],['enlaces.html','🔗','Enlaces'],['viajes.html','✈️','Viajes'],['musica.html','🎵','Música'],['index.html?biblioteca','🗂️','Biblioteca'],['#misapps','⚙️','Mis apps']];
 </script>
 <script>
 /* ---------- navegación ---------- */
@@ -1675,7 +1675,7 @@ init();
 <script>/* Mis apps: cada persona elige qué apps ve (solo en su aparato) */
 (function(){
   var KEY='compartida.apps.ocultas';
-  var APPS=[['calendario.html','📅','Calendario'],['libreta.html','📝','Mi Libreta'],['cuentas.html','💶','Cuentas'],['ocio.html','📚','Estantería'],['enlaces.html','🔗','Enlaces'],['viajes.html','✈️','Viajes']];
+  var APPS=[['calendario.html','📅','Calendario'],['libreta.html','📝','Mi Libreta'],['cuentas.html','💶','Cuentas'],['ocio.html','📚','Estantería'],['enlaces.html','🔗','Enlaces'],['viajes.html','✈️','Viajes'],['musica.html','🎵','Música']];
   function get(){try{return JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){return[]}}
   function set(a){try{localStorage.setItem(KEY,JSON.stringify(a))}catch(e){}apply();}
   var st=document.createElement('style');document.head.appendChild(st);
